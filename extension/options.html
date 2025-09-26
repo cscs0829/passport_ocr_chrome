@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>여권 OCR - 설정</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <h1>설정</h1>
+      <section>
+        <label for="apiKey">(구버전) 기본 API Key</label>
+        <input type="password" id="apiKey" placeholder="sk-..." />
+        <label for="apiKeys">API Keys (JSON, provider별)</label>
+        <textarea id="apiKeys" rows="4" placeholder='{"openai":"sk-...","context7":"ctx-...","gemini":"AIza..."}'></textarea>
+        <label for="endpoint">기본 API Endpoint</label>
+        <input id="endpoint" placeholder="https://api.openai.com/v1/chat/completions" />
+        <label for="models">모델 구성 (JSON Array)</label>
+        <textarea id="models" rows="10" placeholder='[
+  {"id":"gpt-4o-mini","label":"OpenAI gpt-4o-mini","provider":"openai","requestType":"openai-chat","endpoint":"https://api.openai.com/v1/chat/completions","model":"gpt-4o-mini"},
+  {"id":"gemini-1.5-flash","label":"Gemini 1.5 Flash (Context7)","provider":"context7","requestType":"openai-chat","endpoint":"https://api.context7.ai/v1/chat/completions","model":"google/gemini-1.5-flash","authHeader":"x-api-key","authPrefix":""},
+  {"id":"gemini-1.5-flash-direct","label":"Gemini 1.5 Flash (Google)","provider":"gemini","requestType":"gemini","endpoint":"https://generativelanguage.googleapis.com/v1beta","model":"models/gemini-1.5-flash"}
+]' ></textarea>
+        <label for="defaultModel">기본 모델</label>
+        <select id="defaultModel"></select>
+        <button id="save">저장</button>
+      </section>
+    </main>
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

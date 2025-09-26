@@ -1,0 +1,35 @@
+{
+  "name": "passport-ocr-extension",
+  "version": "1.0.0",
+  "description": "여권 이미지에서 OCR 후 JSON/엑셀로 저장하는 Chrome 확장 프로그램",
+  "main": "extension/manifest.json",
+  "scripts": {
+    "build": "echo 'No build step required for Chrome extension'",
+    "dev": "echo 'Load extension in Chrome developer mode'",
+    "package": "zip -r passport-ocr-extension.zip extension/",
+    "lint": "echo 'No linting configured'",
+    "test": "echo 'No tests configured'"
+  },
+  "keywords": [
+    "ocr",
+    "passport",
+    "chrome-extension",
+    "openai",
+    "image-processing",
+    "한국어"
+  ],
+  "author": "parkchangseon",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "local"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {},
+  "dependencies": {},
+  "browserslist": [
+    "last 2 Chrome versions"
+  ]
+}

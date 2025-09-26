@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>여권 OCR</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>여권 OCR</h1>
+    </header>
+    <main>
+      <section class="controls">
+        <label for="model">모델</label>
+        <select id="model"></select>
+        <button id="btnRun">추출</button>
+      </section>
+      <section class="uploader">
+        <input type="file" id="fileInput" accept="image/*" />
+        <div id="preview"></div>
+      </section>
+      <section class="results">
+        <h2>결과</h2>
+        <pre id="resultJson"></pre>
+        <div class="export-options">
+          <label for="sheetName">시트명</label>
+          <input id="sheetName" placeholder="OCR" />
+          <label for="fileName">파일명(.xlsx)</label>
+          <input id="fileName" placeholder="passport_ocr_자동생성.xlsx" />
+          <label style="display:flex;align-items:center;gap:8px;">
+            <input type="checkbox" id="multiSheet" />
+            다건일 때 여러 시트로 저장
+          </label>
+        </div>
+        <button id="btnExport" disabled>엑셀 저장</button>
+        <button id="btnClear" disabled>초기화</button>
+      </section>
+    </main>
+    <script src="lib/xlsx.full.min.js"></script>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
